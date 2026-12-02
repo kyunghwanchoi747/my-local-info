@@ -11,7 +11,7 @@ image: https://images.pexels.com/photos/38000582/pexels-photo-38000582.png?auto=
 *사진: [Phát Trương](https://www.pexels.com/@phat-tr-ng-1662052981), Pexels 제공*
 
 
-안녕하세요, 15년째 성남에서 여러분과 함께 살고 있는 이웃입니다. 우리 동네 곳곳에서 재건축이나 재개발 소식이 들려올 때마다 반갑기도 하고, 한편으로는 익숙지 않은 행정 용어들 때문에 궁금한 점이 많으셨을 겁니다. 오늘은 그중에서도 특히 <strong className="font-bold text-slate-900">'용적률'</strong>이라는 개념을 이웃의 눈높이에서 쉽고 자세하게 설명해 드리고자 합니다. 재건축에서 왜 이 용적률이 그토록 중요한지 함께 이야기 나눠볼까요.
+우리 동네 곳곳에서 재건축이나 재개발 소식이 들려올 때마다 반갑기도 하고, 한편으로는 익숙지 않은 행정 용어들 때문에 궁금한 점이 많으셨을 겁니다. 오늘은 그중에서도 특히 <strong className="font-bold text-slate-900">'용적률'</strong>이라는 개념을 이웃의 눈높이에서 쉽고 자세하게 설명해 드리고자 합니다. 재건축에서 왜 이 용적률이 그토록 중요한지 함께 이야기 나눠볼까요.
 
 <span className="text-xs text-slate-500 block text-center mb-6 mt-2">사진: Tima Miroshnichenko, Pexels 제공</span>
 
@@ -55,6 +55,6 @@ image: https://images.pexels.com/photos/38000582/pexels-photo-38000582.png?auto=
 
 ---
 
-**편집실 한줄평**: 용적률은 재건축의 핵심 열쇠로, 우리 성남 주민들의 미래 주거 환경과 경제적 부담을 결정하는 중요한 숫자입니다.
+**한 줄 정리**: 용적률은 재건축의 핵심 열쇠로, 우리 성남 주민들의 미래 주거 환경과 경제적 부담을 결정하는 중요한 숫자입니다.
 
 재건축·재개발 관련 구체적 사항은 성남시청 및 국토교통부 공식 발표를 확인하시기 바랍니다.
