@@ -1,7 +1,7 @@
 ---
 title: "분당 구미동 재건축, 우리 동네는 어떻게 달라질까요?"
 date: 2026-08-09
-summary: "분당 구미동 재건축의 핵심 개념과 주민들의 궁금증을 15년 성남 이웃의 시선으로 풀어봅니다."
+summary: "분당 구미동 재건축의 핵심 개념과 주민들의 궁금증을 쉽게 풀어봅니다."
 category: 재개발
 tags: [분당, 구미동, 재건축, 1기신도시, 노후계획도시]
 image: https://images.pexels.com/photos/33234792/pexels-photo-33234792.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
